@@ -13,3 +13,27 @@ button:hover {
   color: #ffffff;
   transform: translateY(-1px);
 }
+
+main {
+max-width: 1000px;
+margin: auto;
+}
+
+header {
+  max-width: 1000px;
+margin: auto;
+text-align: center;
+}
+
+form {
+  font-family: Comic Sans MS;
+   background-color: rgba(210, 149, 230, 0.7);
+  width: -8000px;
+  padding: 25px;
+  text-align: center;
+  border: 2px solid rgb(176, 75, 214);
+}
+
+.body {
+  background-color: rgb(103, 100, 196);
+}
